@@ -14,13 +14,7 @@ on:
         type: string
   push:
     branches:
-      - '!release-branch'
-      - release-1*
-      - master
-      - 1.*
-      - develop
-      - MOSIP*
-      - tf_nira_dev
+      - myanmar
 
 jobs:
   build-maven-admin-services:
